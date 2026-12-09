@@ -1,0 +1,6 @@
+{
+  "name": "분실물 보관 대장",
+  "description": "물품명, 분류, 발견 장소를 등록하고 Firebase Firestore로 보관 및 반환 상태를 관리하는 단일 HTML 분실물 관리 웹페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
